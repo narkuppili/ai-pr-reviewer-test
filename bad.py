@@ -8,4 +8,5 @@ def get_user(user_id):
     return conn.execute(q).fetchone()
 
 def divide(a, b):
+    print("hello")
     return a / b   # no zero-check
